@@ -1,0 +1,476 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\views\\genre\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\genre\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\views\\genre\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\genre\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\areas\\manage\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\views\\bookcontoller\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\views\\bookcontoller\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\controllers\\bookcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\controllers\\bookcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\models\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\models\\data\\pustokappdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\data\\pustokappdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\models\\common\\auditentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\common\\auditentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Migrations\\20250822201725_mig19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PustokApp\\Migrations\\20250822201725_mig19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\models\\bookimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\bookimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|c:\\users\\azsoft\\source\\repos\\pustokapp\\pustokapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1853CCBB-2A3C-4E68-A025-4E9C716595A7}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T13:23:15.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Genre\\Index.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Genre\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Genre\\Index.cshtml",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Genre\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T16:37:15.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:20:56.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenreController.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\GenreController.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Controllers\\GenreController.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\GenreController.cs",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Controllers\\GenreController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T16:35:51.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T15:31:22.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T15:13:44.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAD4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T14:46:39.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Genre\\Create.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Genre\\Create.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Genre\\Create.cshtml",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Genre\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T12:13:14.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T14:49:01.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PustokApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T12:45:36.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Program.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Program.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Program.cs",
+              "RelativeToolTip": "PustokApp\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:09:48.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PustokApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T12:56:55.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T14:52:44.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "PustokApp\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "PustokApp\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-26T14:15:54.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Views\\BookContoller\\Detail.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Views\\BookContoller\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Views\\BookContoller\\Detail.cshtml",
+              "RelativeToolTip": "PustokApp\\Views\\BookContoller\\Detail.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:20:33.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PustokApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:56:38.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PustokApp\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T13:15:38.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PustokAppDb.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Data\\PustokAppDb.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Models\\Data\\PustokAppDb.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Data\\PustokAppDb.cs",
+              "RelativeToolTip": "PustokApp\\Models\\Data\\PustokAppDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T11:50:47.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Author.cs",
+              "RelativeToolTip": "PustokApp\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:08:45.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Homevm.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\ViewModels\\Homevm.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Models\\ViewModels\\Homevm.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\ViewModels\\Homevm.cs",
+              "RelativeToolTip": "PustokApp\\Models\\ViewModels\\Homevm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:14:04.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookContoller.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Controllers\\BookContoller.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Controllers\\BookContoller.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Controllers\\BookContoller.cs",
+              "RelativeToolTip": "PustokApp\\Controllers\\BookContoller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T22:37:24.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20250822201725_mig19.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Migrations\\20250822201725_mig19.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Migrations\\20250822201725_mig19.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Migrations\\20250822201725_mig19.cs",
+              "RelativeToolTip": "PustokApp\\Migrations\\20250822201725_mig19.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:17:25.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuditEntity.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Common\\AuditEntity.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Models\\Common\\AuditEntity.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Common\\AuditEntity.cs",
+              "RelativeToolTip": "PustokApp\\Models\\Common\\AuditEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T11:49:10.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Models\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "PustokApp\\Models\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T11:42:43.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Models\\Genre.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Genre.cs",
+              "RelativeToolTip": "PustokApp\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:11:09.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookImage.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\BookImage.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Models\\BookImage.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\BookImage.cs",
+              "RelativeToolTip": "PustokApp\\Models\\BookImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:12:47.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Slide.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Slide.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Models\\Slide.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\Models\\Slide.cs",
+              "RelativeToolTip": "PustokApp\\Models\\Slide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:25:54.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "PustokApp\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\PustokApp\\PustokApp\\appsettings.Development.json",
+              "RelativeToolTip": "PustokApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-22T12:02:00.024Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
